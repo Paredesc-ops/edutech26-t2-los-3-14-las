@@ -1,4 +1,4 @@
-# Juegos de El Mago y Esteban
+# Fabricantes de videojuegos 
 
 Portal con todos los juegos de **Emilio "El Mago" Paredes** y **Esteban Benavides**.
 
