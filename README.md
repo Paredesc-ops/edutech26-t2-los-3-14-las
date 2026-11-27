@@ -4,7 +4,7 @@ Portal con todos los juegos de **Emilio "El Mago" Paredes** y **Esteban Benavide
 
 **Ver el portal:** https://paredesc-ops.github.io/
 
-## Juegos de Emilio "El Mago" Paredes
+## Juegos de Emilio Paredes
 
 | Juego | Jugar | Código |
 |---|---|---|
